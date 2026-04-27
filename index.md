@@ -17,16 +17,18 @@ To prove the logic was actionable, a custom helper function, get_targeted_group,
 
 Graph 1: 
 
-<img src="finalproject/static/imgs/priorexp.png" alt="Prior Experience Graph."  width="800"/>
+<img src="static/imgs/priorexp.png" alt="Prior Experience Graph."  width="800"/>
 
 This bar chart illustrates the significant difference in programming backgrounds across the students in the section. The data shows a large concentration of students in the "None to less than one month" category, while higher experience tiers like "Over 2 years" contain a very small fraction of the class. This visual confirms that the primary need for the course is to support absolute beginners and some intermediates, justifying the creation of study groups that prevent newcomers from feeling overwhelmed by more experienced peers.
 
 Graph 2: 
-<img src="<finalproject/static/imgs/majors.png" alt="Distribution of Majors Graph."  width="800"/>
+
+<img src="static/imgs/majors.png" alt="Distribution of Majors Graph."  width="800"/>
 This relational plot maps the intersection of student departments and their technical backgrounds, revealing clear clusters for targeted grouping. By visualizing the data points (majors) against the experience tiers, we can see that certain large majors, such as Economics and Psychology, have a high density of beginners. This graph serves as the reference for the double-targeted strategy, proving that we can form cohesive groups of students who share both a common academic major and a similar starting point in coding.
 
 Graph 3: 
-<img src="<finalproject/static/imgs/grades.png" alt="Distribution of Grades. "  width="800"/>
+
+<img src="static/imgs/grades.png" alt="Distribution of Grades. "  width="800"/>
 This categorical plot examines the relationship between a student's seniority (graduation year) and their prior experience. The distribution indicates that the beginner population is spread across all four years, though there is a noticeable peak among underclassmen. This analysis suggests that while experience is the primary factor for grouping, "year" could be used as a secondary filter to group students with their own class cohorts, further increasing the social comfort and likeness of the students in the study groups.
 
 Other:
